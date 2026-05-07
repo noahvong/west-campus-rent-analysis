@@ -1,0 +1,63 @@
+Name,Base_Rent,Sq_Ft,Walk_Score,Transit_Score,Miles_From_Campus,Amenities_Count,Opening_Year,Luxury
+Quarters Nueces House,1819,520,96,67,0.3,4,2008,0
+1883 at Cameron House,1574,529,93,65,0.7,3,2006,0
+1883 at Montgomery House,1574,529,94,67,0.5,2,2006,0
+Preservation Square,1350,579,93,62,0.6,0,1982,0
+Lone Star Lofts,1200,553,88,59,0.7,1,1965,0
+Quarters at Grayson House,1799,543,94,64,0.4,3,2008,0
+Texan Pearl,1295,464,92,63,0.6,2,2008,0
+Penthouse,1294,580,95,68,0.7,0,1963,0
+Barranca Square,1295,565,90,61,0.7,1,1969,0
+Pease Parkside,800,564,80,52,0.8,1,1968,0
+Grandmarc,2019,683,95,67,0.4,6,2012,1
+Nob Hill,1349,650,80,55,0.9,0,1963,0
+Barkley Houses,1500,750,95,67,0.9,1,1977,0
+Lenox Condos,1500,750,93,62,0.5,1,1985,0
+Marian Condos,1150,500,89,63,0.7,1,1972,0
+Rise at West Campus,1674,362,96,67,0.4,6,2023,1
+The Mark,1417,572,95,67,0.4,10,2023,1
+Union on 24th,1941,315,95,64,0.3,12,2023,1
+Union on San Antonio,1925,288,96,68,0.4,8,2024,1
+Villas on 26th,1500,590,92,63,0.6,3,2014,1
+9 at Rio,2047,464,92,64,0.5,5,2019,1
+9 at West Campus,2300,567,87,58,0.8,6,2018,1
+Moontower,2197,520,96,68,0.4,8,2020,1
+The Standard,1972,362,94,65,0.4,8,2021,1
+The Block,1497,632,94,65,0.6,2,2008,0
+26 West,2309,600,95,67,0.5,6,2008,1
+Ion,1899,531,96,68,0.4,5,2025,1
+Regents West,NA,470,92,63,0.6,4,2013,0
+Crest at Pearl,1779,660,93,64,0.6,3,2014,0
+21 Rio,2110,681,95,67,0.5,4,2009,1
+Tradition on Rio,1782,612,95,67,0.6,4,2014,1
+Legacy on Rio,2050,463,92,66,0.6,5,2014,1
+The Sinclair,2269,550,94,67,0.6,6,2026,1
+Inspire on 22nd,2129,550,95,67,0.4,4,2019,1
+Signature 1909,1965,563,95,67,0.5,4,2018,1
+Skyloft,1999,307,96,68,0.3,4,2018,1
+Noble 2500,2174,504,91,62,0.6,3,2023,1
+Envoy Apartments,1150,425,88,60,0.6,0,1965,0
+Rio Grande Square ,1195,410,94,64,0.7,1,1958,0
+The Carrells,995,650,95,65,0.6,0,1978,0
+24 Longview,1150,312,84,56,0.7,3,2012,0
+21 Pearl,1799,596,93,62,0.6,3,2013,0
+2207 Leon,1100,550,62,51,0.7,1,1971,0
+Escala at San Gabriel,1050,445,90,61,0.7,1,1973,0
+Croix Condos,1600,715,95,64,0.4,0,1982,0
+Galileo Subs,1400,465,91,62,0.6,0,2008,0
+Pearl at 22 Condos,1100,369,94,65,0.5,0,1982,0
+Orange Tree Condos ,1200,550,95,67,0.4,1,1977,0
+Stoneleigh Condos,1250,674,90,61,0.7,1,1985,0
+The Overlook Condos,1600,634,90,61,0.7,1,1982,0
+Graham Subdivisions,875,650,89,63,0.7,0,1965,0
+West Campus Cottages,1475,437,85,57,0.6,0,1966,0
+Rio Grande Condos,1100,516,95,65,0.9,0,1982,0
+Salado Place,1300,405,92,63,0.6,0,1984,0
+Leon St Condos,1000,550,62,51,0.7,0,1981,0
+Buena Vista Condos,1750,649,93,46,0.5,0,1982,0
+Wedgewood Condos,1400,400,94,64,0.6,1,1986,0
+Star West Condos,1000,553,90,61,0.7,0,1962,0
+Landmark Square Condos,1450,607,93,64,0.6,0,1982,0
+Harwood Subdivions,1200,432,92,63,0.8,0,2021,0
+Texan Shoal Creek Subdivisions,1600,533,88,59,0.7,1,2007,0
+Treehouse Condos ,1550,642,89,63,0.7,0,1982,0
